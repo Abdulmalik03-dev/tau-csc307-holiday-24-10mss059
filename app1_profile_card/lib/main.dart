@@ -143,6 +143,11 @@ class _StudentAppState extends State<StudentApp> {
                         title: 'Phone',
                         value: '09165550714',
                       ),
+                      const DetailRow(
+                        icon: Icons.code,
+                        title: 'GitHub',
+                        value: '@Abdulmalik03-dev',
+                      ),
                     ],
                   ),
                 ),
